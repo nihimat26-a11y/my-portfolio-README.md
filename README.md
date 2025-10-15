@@ -32,7 +32,7 @@ I’m improving my digital and technical skills to grow as a remote professional
 
 If you’d like to connect or collaborate, feel free to reach out:
 📧 Email: [nihimat26@gmail.com]
-🌐 LinkedIn: [👋 Hi, I’m Muhammed Neemah
+🌐 LinkedIn: [https://www.linkedin.com/in/muhammed-neemah-56957933b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
 
 Welcome to my GitHub portfolio!
 I’m a motivated and detail-oriented remote professional with experience in virtual assistance, data entry, research, and content support.
@@ -65,6 +65,6 @@ I’m improving my digital and technical skills to grow as a remote professional
 📫 Contact Me
 
 If you’d like to connect or collaborate, feel free to reach out:
-📧 Email: [your email here]
-🌐 LinkedIn: [your LinkedIn link here]
+📧 Email: [nihimat26@gmail.com]
+🌐 LinkedIn: [https://www.linkedin.com/in/muhammed-neemah-56957933b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app]
 ]
